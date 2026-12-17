@@ -1,5 +1,7 @@
 # Componentes Educt — imagens e GIFs para compartilhar
 
+**Página para clicar e visualizar (sem zip): https://faisstzera.github.io/educt-componentes/**
+
 Capturas de componentes da biblioteca do Educt (DS + padrões de UI/UX), feitas para
 mostrar aos devs como cada peça se comporta, incluindo os dois estados animados.
 Abra o `index.html` para ver tudo numa página só (sem dependências).
